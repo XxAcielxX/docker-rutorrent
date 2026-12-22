@@ -1,5 +1,21 @@
 # Changelog
 
+## v5.3.29-a01
+### Changes
+* Update to `ruTorrent v5.3.29` in https://github.com/crazy-max/docker-rtorrent-rutorrent/pull/630
+* Update to `rTorrent and libTorrent  0.16.29` in https://github.com/crazy-max/docker-rtorrent-rutorrent/pull/629
+
+### Base Image
+* Allow selecting the ruTorrent profile for plugin initialization by @crazy-max in https://github.com/crazy-max/docker-rtorrent-rutorrent/pull/626
+* Update curl from 8.23.0 to 8.24.0 in https://github.com/crazy-max/docker-rtorrent-rutorrent/pull/633
+* Update unrar from 7.3.2 to 7.3.3 in https://github.com/crazy-max/docker-rtorrent-rutorrent/pull/635
+* Alpine Linux 3.25 in https://github.com/crazy-max/docker-rtorrent-rutorrent/pull/631
+
+>[!IMPORTANT]
+>This release updates PHP to 8.5.14 to address multiple security vulnerabilities. See the [PHP security announcement](https://www.php.net/archive/2026.php#2026-12-17-1) for details.
+>
+> Pull the updated image and recreate your containers to apply the fixes.
+
 ## v5.3.25-a01
 ### Changes
 * Update to `ruTorrent v5.3.25` in https://github.com/crazy-max/docker-rtorrent-rutorrent/pull/625
