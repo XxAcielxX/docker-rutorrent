@@ -1,7 +1,8 @@
 # Changelog
 
 ## v5.3.30-a01
-### Update ruTorrent from 5.3.29 to 5.3.30 by @crazy-max in #639
+### Changes
+* Update ruTorrent from 5.3.29 to 5.3.30 by @crazy-max in #639
 
 ## v5.3.29-a01
 ### Changes
